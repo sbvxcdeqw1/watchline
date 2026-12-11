@@ -1,2 +1,9 @@
-# watchline
-Watchline for Windows — downloads and updates for the LAN camera viewer
+# Watchline
+
+Приложение для просмотра IP-камер и записи видео в Windows x64. Запись RTSP сохраняет исходный поток без перекодирования.
+
+- [Переносимая версия](../../releases/latest/download/Watchline-portable.zip) — распакуйте архив и запустите `Watchline.exe`.
+- [Установщик](../../releases/latest/download/Watchline-Setup.msi) — создаёт ярлыки на рабочем столе и в меню «Пуск». В переносимой версии их можно создать через меню **Watchline**.
+- [Все выпуски](../../releases) — здесь публикуются файлы для автообновления.
+
+При наличии новой версии Watchline скачивает её, сверяет контрольную сумму и предлагает перезапуск. Автопроверку можно выключить в меню **Watchline**.
